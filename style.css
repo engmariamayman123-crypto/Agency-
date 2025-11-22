@@ -1,0 +1,936 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+.burger-icon{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    color: white; /* اللون حسب الخلفية */
+    z-index: 999;
+    cursor: pointer;
+    background-color: #0596a1; /* مفيش خلفية */
+    padding: 20px;
+    border-radius: 50%;
+    
+}
+
+/* section one */
+.hero{
+    display: flex;
+    width: 1400px;
+    height: 400px;
+    background: #000;
+}
+/* -------------------left side----------------- */
+.left{
+    width: 1660px;
+    height: 660px;
+    background-color: #0596a1;
+    background: url(./photo/bgsec.svg) no-repeat center/cover;
+    position: relative;
+    color: azure;
+}
+/* .burger{
+    position: sticky;
+    top: 20px;
+    left: 10px;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 20px; 
+    border: 1px solid  ;
+    background-color:  #0596a1;
+} */
+.left h1{
+    position: absolute;
+    top: 350px;
+    left: 350px;
+    transform: translate(-50%, -50%);
+    font-size: 60px;
+    text-align: center;
+}
+.logo{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 24px;
+}
+/* ---------------right side-------------- */
+.right{
+    width: 1060px;
+    height: 640px;
+    display: flex;
+    flex-direction: column;
+}
+/* yellow box */
+.top-box{
+    width: 760px;
+    height: 450px;
+    background-color: #dabf07;
+    display: flex;
+    position: relative;
+}
+.top-box-image { flex: 1; }
+.top-box-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  position: absolute;
+  top:27px;
+  left: 20px;
+
+}
+
+.top-box-content {
+  flex: 2;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:flex-end;
+  text-align: right;
+}
+
+.top-box-content h3 { 
+     font-size: 26px;
+      margin-bottom: 6px;
+      color: #fff; 
+}
+.top-box-content h1 { 
+    font-size: 52px; 
+    margin-bottom: 12px;
+    color: #fff;  
+}
+.top-box-content p {  
+    line-height: 1.6; 
+    color: #fff; 
+    margin-bottom: 18px;
+}
+.top-box-content button {
+  padding: 12px 35px;
+  border: 1px solid;
+  background: transparent;
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-right: 40px;
+  font-size: 15px ;
+}
+.top-box-content button:hover{
+    color: #dabf07;
+    background: #fff;
+}
+/* green box */
+.buttom-box{
+    width: 760px;
+    height: 450px;
+    background-color: #9cc11a;
+    display: flex;
+    position: relative;
+}
+.bottom-box-content {
+  flex: 2;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:flex-start;
+}
+.bottom-box-content h3 { 
+     font-size: 26px;
+      margin-bottom: 6px;
+      color: #fff; 
+}
+.bottom-box-content h1 { 
+    font-size: 52px; 
+    margin-bottom: 12px;
+    color: #fff;  
+}
+.bottom-box-content p {  
+    line-height: 1.6; 
+    color: #fff; 
+    margin-bottom: 18px;
+}
+.bottom-box-image {
+  flex: 1;
+}
+.bottom-box-image img {
+  width: 350px;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  position: absolute;
+   top:100px;
+  left: 350px;
+}
+.bottom-box-content button {
+  padding: 12px 35px;
+  border: 1px solid;
+  background: transparent;
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-left: 40px;
+  font-size: 15px ;
+}
+.bottom-box-content button:hover{
+    color: #9cc11a;
+    background: #fff;
+}
+/* section two */
+.second-section {
+  text-align: center;
+  padding: 60px 0;
+  width: 1400px;
+  height: 809px;
+  position: relative;
+  top: 300px;
+}
+
+.second-section h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.second-section p {
+  max-width: 600px;
+  margin: 20px auto 40px;
+}
+
+.boxes {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.box {
+  width: 350px;
+  height: 185px;
+  background: #fff;
+  box-shadow:0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding-top: 60px;
+  position: relative;
+  transition: transform 0.3s ease;
+  margin-top: 50px;
+}
+
+.box img {
+  width: 100px;
+  height: 100px;
+  border-radius: 30px;
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: top 0.3s ease;
+}
+
+.box:hover img {
+  top: -70px;
+}
+
+.main-btn {
+  padding: 12px 30px;
+  background:#0596a1;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 40px;
+}
+/* section three */
+.stats-section {
+  width: 100%;
+  padding: 50px 100px;
+  height: 530px;
+  background: #f7f8fb;
+  margin-top: 100px;
+}
+
+.top-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.left-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.left-text h4 {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.left-text h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.left-text p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.right-image img {
+  width: 195px;
+  height: 238px;
+  object-fit: cover;
+}
+
+.bottom-stats {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 20px;
+}
+
+.stat-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-box img {
+  width: 40px;
+  height: 40px;
+  transition:  transform 0.3s ease;
+}
+.stat-box:hover img {
+    transform: translateY(-10px);
+}
+.stat-box h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.stat-box p {
+  font-size: 14px;
+  color: #777;
+}
+/* section four */
+.team {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.team h1 {
+  font-size: 52px;
+  margin-bottom: 10px;
+}
+
+.team p {
+  color: #777;
+  margin-bottom: 90px;
+  line-height: 1.5;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  position: relative;
+  width: 300px;
+}
+
+.member-photo {
+  width: 100%;
+  display: block;
+}
+
+.brush-name {
+  position: absolute;
+  bottom: 60px; /* مكان الفرشاة فوق الصورة */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  margin-top: 20px;
+}
+
+.brush-img {
+  width: 300px;
+  transition: 0.3s ease;
+  margin-bottom: 80px;
+}
+
+.brush-name span {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.team-card:hover .brush-img {
+  content: url("./photo/bghover.png"); /* صورة الفرشاة وقت الهوفر */
+
+}
+
+.role {
+  margin-top: 80px;
+  font-size: 18px;
+  color: #777;
+}
+
+.social-icons {
+  margin-bottom: 8px;
+}
+
+.social-icons i {
+  margin: 0 5px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s;
+  position: relative;
+  top: -80px;
+}
+
+.social-icons i:hover {
+  color: #000;
+}
+/* section five */
+.slider-section {
+  width: 100%;
+  text-align: center;
+  height: 900px;
+  position: relative;
+  background-color: #f7f8fb;
+}
+
+.top-content {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 30px 0 70px 0;
+}
+
+.lefts-text {
+  font-size: 38px;
+  font-weight: bold;
+  text-align: left;
+  position: relative;
+  left: -70px;
+  top: 50px;
+}
+
+.rights-title {
+  font-size: 14px;
+  color: gray;
+  text-align: left;
+  position: relative;
+  top: 50px;
+}
+
+.slider {
+  position: relative;
+  width: 1110px;
+  height: 632px;
+  margin: 50px auto;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* الأزرار */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #9cc11a;
+  color: white;
+  padding: 12px 17px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  user-select: none;
+}
+
+.prev { left: 40px; }
+.next { right: 40px; }
+
+/* النص */
+.image-info span {
+  margin-top: 50px;
+  font-size: 25px;
+  color: #000;
+  margin-right: 110px;
+  gap: 26px;
+}
+/* section 6 */
+/* General Styles */
+.pricing-section {
+  width: 100%;
+  padding: 60px 0;
+  background: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+ .container h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.intro-text {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+/* Pricing Grid */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Pricing Cards */
+.pricing-card {
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.5s ease;
+  height: 400px;
+  background-color: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.card-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.5s ease;
+}
+
+/* Unique H2 Colors */
+.card-1 h2 { 
+    color: #9cc11a;
+    font-size: 42px;  
+} 
+.card-2 h2 {
+    color: #dabf07; 
+    font-size: 42px; 
+} 
+.card-3 h2 {
+    color: #0596a1; 
+    font-size: 42px; 
+} 
+.card-4 h2 { 
+    color: #9cc11a; 
+    font-size: 42px; 
+} 
+
+.billing-type {
+  font-weight: bold;
+  margin: 10px 0 20px;
+  color: #555;
+  transition: all 0.5s ease;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.features li {
+  padding: 8px 0;
+  color: #555;
+  border-bottom: 1px solid #eee;
+  transition: all 0.5s ease;
+}
+
+/* Hover Effects */
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  background-size: cover;
+  background-position: center;
+}
+
+/* .pricing-card:hover .card-content {
+  background: rgba(0,0,0,0.7);
+} */
+
+.pricing-card:hover h2,
+.pricing-card:hover .billing-type,
+.pricing-card:hover .features li {
+  color: white;
+}
+
+/* Background Images on Hover */
+.card-1:hover { background: url('./photo/bgbox.svg') no-repeat center/cover; }
+.card-2:hover { background: url('./photo/bgbox.svg') no-repeat center/cover; }
+.card-3:hover { background: url('./photo/bgbox.svg') no-repeat center/cover; }
+.card-4:hover { background: url('./photo/bgbox.svg') no-repeat center/cover; }
+
+/* Responsive Design
+@media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+} */
+/* section 7 */
+.designf-blogs {
+  background-color: #f8f9fb; /* الخلفية الرمادي الفاتح */
+  padding: 60px 0;
+  height: 645px;
+}
+
+.containerf {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+}
+
+.computerf {
+  position: relative;
+  width: 486px; /* مقاس الكمبيوتر */
+  left: 30px;
+  top: 50px;
+}
+
+.computerf-img {
+  width: 100%;
+  display: block;
+}
+
+.screenf-img {
+  position: absolute;
+  top: 38px;   /* المسافة من فوق */
+  left: 44px;  /* المسافة من اليسار */
+  width: 409px; /* عرض الشاشة */
+  height: 229px; /* ارتفاع الشاشة */
+  object-fit: cover;
+}
+
+.textf-content {
+  max-width: 500px;
+  position: absolute;
+  right: 300px;
+}
+
+.textf-content h2 {
+  font-size: 48px;
+  margin-bottom: 33px;
+  color: #000;
+}
+
+.textf-content p {
+  font-size: 16px;
+  color: #202020;
+  margin-bottom: 25px;
+  line-height: 35px;
+}
+
+.btnf {
+  display: inline-block;
+  background-color: #0596a1;
+  color: white;
+  padding: 15px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 16px;
+  transition: background 0.3s;
+}
+
+.btnf:hover {
+  background-color: #9cc11a;
+}
+/* section 8 */
+.happyz-customers {
+  background-color: #fff;
+  padding: 60px 0;
+  height: 645px;
+  width: 100%;
+
+}
+
+.happyz-customers .containerz {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.testimonialz {
+  max-width: 400px;
+  text-align: center;
+  margin-left: 100px;
+  margin-top: 70px;
+}
+
+.quotez-icon {
+  width: 30px;
+  margin-bottom: 15px;
+}
+
+.quotez-text {
+  font-style:normal;
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 25px;
+}
+
+.authorz-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.authorz-name {
+  display: block;
+  font-weight: bold;
+  color: #000;
+  font-size: 24px;
+}
+
+.textz-content {
+  max-width: 500px;
+  position: absolute;
+  right: 200px;
+}
+
+.textz-content h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.textz-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 25px;
+}
+/* section 9 */
+.graym-banner {
+  background-image: url("./photo/marquee.svg"); /* هنا حطي صورة الباك جراوند */
+  background-size: cover;
+  background-position: center;
+  height: 270px;
+}
+/* section 10 */
+/* تنسيق عام للسكشن */
+.contactk-section {
+  padding: 50px 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  height: 827px;
+}
+
+/* الحاوية الرئيسية */
+.contactk-section .containerk {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin-top: 70px;
+  margin-left: 150px;
+  gap: 50px;
+}
+
+/* الجزء الشمال */
+.contactk-left {
+  flex: 1;
+}
+
+.contactk-left h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.contactk-left h2 strong {
+  font-weight: bold;
+}
+
+/* الفورم */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+}
+
+form .rowk {
+  display: flex;
+  gap: 15px;
+  position: absolute;
+  width: 300px;
+  height: 198px;
+  margin-left: 220px;
+}
+form input{
+  display: flex;
+  gap: 15px;
+  width: 200px;
+  height: 50px;
+}
+form textarea {
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+  width: 100%;
+}
+
+form textarea {
+  resize: none;
+  height: 180px;
+}
+
+form button {
+  background-color: #a5c72c; /* الأخضر في الصورة */
+  color: white;
+  padding: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 25px;
+}
+
+form button:hover {
+  background-color: #0596a1;
+}
+
+/* الجزء اليمين */
+.contactk-right {
+  flex: 1;
+  margin-top: 130px;
+  margin-left: 90px;
+}
+
+.contactk-info {
+  margin-bottom: 10px;
+  
+}
+
+.contactk-info p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.contactk-info p img{
+  color: #a5c72c;
+  margin-right: 8px;
+  margin-top: 9px;
+  object-fit: contain;
+  width: 30px;
+  height: 30px;
+}
+
+/* صورة النبات */
+.plantk-img img {
+  /* max-width: 120px; */
+  width: 324px;
+  height: 186px;
+  margin-top: 180px;
+}
+
+/* الفوتر المصغر */
+.minik-footer {
+  text-align:center;
+  margin-top: -80px;
+  margin-right: 690px;
+}
+
+.socialk-icons {
+  margin-bottom: 15px;
+}
+
+.socialk-icons i {
+  margin: 0 8px;
+  cursor: pointer;
+  color: #333;
+  font-size: 20px;
+  gap: 20px;
+}
+
+.socialk-icons i:hover {
+  color: #a5c72c;
+}
+
+.minik-footer p {
+  font-size: 13px;
+  color: #777;
+  position: relative;
+  bottom: 5px;
+
+}
+/* الزار التوب */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px; /* لو عايزاه شمال غيّريها لـ left */
+  background-color: #a5c72c;
+  color: white;
+  padding: 12px;
+  border-radius: 50%;
+  font-size: 18px;
+  text-align: center;
+  text-decoration: none;
+  z-index: 999;
+  transition: background 0.3s;
+}
+
+.back-to-top:hover {
+  background-color: #333;
+}
